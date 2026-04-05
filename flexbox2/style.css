@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+header{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 19px;
+    position: fixed;
+    width: 100%;
+
+}
+header nav a{
+    text-decoration: none;
+    padding: 7px;
+    color: #fff;
+}
+header h1{
+    color: #fff;
+}
+header input{
+    border-radius: 5px;
+    padding: 6px;
+}
+.bg{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(watches-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.bg h1{
+    color: #fff;
+    text-align: center;
+    /* padding-bottom: 300px; */
+    padding-top: 370px;
+
+}
+.bg p{
+    color: #fff;
+    text-align: center;
+    /* padding-top: 50px; */
+    
+}
+header nav a:hover{
+    background-color: #d29471;
+    border-radius: 12px;
+}
+.cards{
+    background-color: #000;
+    justify-content: space-evenly;
+    display: flex;
+    text-align: center;
+    padding: 50px;
+    /* width: 100%; */
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 50px;
+    
+
+
+}
+.card{
+    background-color:#d29471;
+    width: 300px;
+    border-radius: 16px;
+    padding-bottom: 15px;
+    
+
+}
+.card img{
+    width: 280px;
+    padding: 15px;
+    border-radius: 25px;
+
+}
+.card input{
+    padding: 8px;
+    width: 80%;
+    border-radius: 8px;
+    
+}
+.card h1{
+    padding-bottom: 18px;
+}
+.card input:hover{
+    background-color: #d29471;
+    color: #fff;
+}
